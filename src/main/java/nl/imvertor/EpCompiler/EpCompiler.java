@@ -87,7 +87,7 @@ public class EpCompiler extends Step {
 			String mimVersion = configurator.getXParm("appinfo/metamodel-minor-version");
 			// check of MIM resultaat beschikbaar is 
 			succeeds = succeeds && AnyFile.exists(configurator.getXParm("properties/WORK_MIMFORMAT_XMLPATH",false));
-			// verwerk MIM naar EP
+			// verwerk MIM naar EP --> redirect naar MIM 1.2 want die implementatie is leidend
 			succeeds = succeeds && transformer.transformStep("properties/WORK_MIMFORMAT_XMLPATH","properties/WORK_EP_XMLPATH_PRE", "properties/IMVERTOR_EP2_" + mimVersion + "_XSLPATH_PRE");
 			succeeds = succeeds && transformer.transformStep("properties/WORK_EP_XMLPATH_PRE","properties/WORK_EP_XMLPATH_CORE", "properties/IMVERTOR_EP2_" + mimVersion + "_XSLPATH_CORE");
 			succeeds = succeeds && transformer.transformStep("properties/WORK_EP_XMLPATH_CORE","properties/WORK_EP_XMLPATH_FINAL", "properties/IMVERTOR_EP2_" + mimVersion + "_XSLPATH_POST");
