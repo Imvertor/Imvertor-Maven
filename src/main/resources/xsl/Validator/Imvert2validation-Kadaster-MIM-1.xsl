@@ -195,7 +195,7 @@
         <xsl:next-match/>
     </xsl:template>
     
-    <xsl:template match="imvert:attribute[../../imvert:stereotype/@id = ('stereotype-name-composite','stereotype-name-complextype')]">
+    <xsl:template match="imvert:attribute[../../imvert:stereotype/@id = ('stereotype-name-composite','stereotype-name-complextype')]" priority="1">
         <!--setup-->
         <xsl:variable name="class" select="../.."/>
         
@@ -264,7 +264,7 @@
     </xsl:template>
    
    
-    <xsl:template match="imvert:attribute[$use-identifier-domains and imf:get-tagged-value(.,'##CFG-TV-DOMAIN')]">
+    <xsl:template match="imvert:attribute[$use-identifier-domains and imf:get-tagged-value(.,'##CFG-TV-DOMAIN')]" priority="2">
         
         <xsl:variable name="domain-value" select="imf:get-tagged-value(.,'##CFG-TV-DOMAIN')"/>
         
