@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cs:ConceptualSchema xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:cs="http://www.imvertor.org/metamodels/conceptualschemas/model/v20181210"
+    xmlns:cs-ref="http://www.imvertor.org/metamodels/conceptualschemas/model-ref/v20181210"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:xi="http://www.w3.org/2001/XInclude"
+    xsi:schemaLocation="http://www.imvertor.org/metamodels/conceptualschemas/model/v20181210 
+    ../../../etc/xsd/ConceptualSchema/root/model/v20181210/ConceptualSchemas_Model_v1_0.xsd">
+    
+    <!-- conceptual schema for IMBAG -->
+    <cs:id>IMBAG</cs:id>
+    <cs:shortName>imbag</cs:shortName>
+    <cs:desc>Het informatiemodel van de Basisregistratie Adressen en Gebouwen (BAG). </cs:desc>
+    <cs:data-location>https://docs.geostandaarden.nl/mim/</cs:data-location>
+    <cs:url>http://www.vng.nl/conceptual-schemas/IMBAG</cs:url>
+    <cs:catalogUrl>https://geonovum.github.io/imbag/[entry]</cs:catalogUrl>
+    
+</cs:ConceptualSchema>
+            

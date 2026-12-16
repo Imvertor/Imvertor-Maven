@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <cs:ConceptualSchemas xmlns:xlink="http://www.w3.org/1999/xlink"
-                      xmlns:cs="http://www.imvertor.org/metamodels/conceptualschemas/model/v20181210"
-                      xmlns:cs-ref="http://www.imvertor.org/metamodels/conceptualschemas/model-ref/v20181210"
-                      xmlns:xi="http://www.w3.org/2001/XInclude"
-                      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-                      xsi:schemaLocation="http://www.imvertor.org/metamodels/conceptualschemas/model/v20181210
-                      ../../../etc/xsd/ConceptualSchema/root/model/v20181210/ConceptualSchemas_Model_v1_0.xsd">
+   xmlns:cs="http://www.imvertor.org/metamodels/conceptualschemas/model/v20181210"
+   xmlns:cs-ref="http://www.imvertor.org/metamodels/conceptualschemas/model-ref/v20181210"
+   xmlns:xi="http://www.w3.org/2001/XInclude"
+   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+   xsi:schemaLocation="http://www.imvertor.org/metamodels/conceptualschemas/model/v20181210
+   ../../../etc/xsd/ConceptualSchema/root/model/v20181210/ConceptualSchemas_Model_v1_0.xsd">
    <cs:mappings>
       <cs:Mapping>
          <cs:name>NEN3610_GML321</cs:name>
@@ -14,6 +14,7 @@
             <cs-ref:MapRef xlink:href="#MIM111"/>
             <cs-ref:MapRef xlink:href="#VNGR-MAP"/>
             <cs-ref:MapRef xlink:href="#VNGR-GENERIEK"/>
+            <cs-ref:MapRef xlink:href="#IMBAG"/>
          </cs:use>
       </cs:Mapping>
    </cs:mappings>
@@ -26,6 +27,7 @@
          
          <xi:include href="../../KING/xsd/cs-VNGR.xml"/>
          <xi:include href="../../KING/xsd/cs-VNGR-GENERIEK.xml"/>
+         <xi:include href="../../KING/xsd/cs-IMBAG.xml"/>
          
          <!--maps:-->
          
@@ -35,6 +37,8 @@
          
          <xi:include href="../../KING/xsd/cm-VNGR-MAP.xml"/>
          <xi:include href="../../KING/xsd/cm-VNGR-GENERIEK.xml"/>
+         <xi:include href="../../KING/xsd/cm-IMBAG.xml"/>
+         
          
       </cs:ConceptualSchemasComponents>
    </cs:components>
